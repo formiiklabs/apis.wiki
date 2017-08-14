@@ -4,7 +4,8 @@ Para este ejemplo utilizaremos [Restlet Client](https://restlet.com/modules/clie
 
 Una vez iniciado el cliente, en la parte inferior se encuentra la opción de importar.
 
-![Opción de importar](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/import.png)
+<img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/import.png" width="200">
+
 
 
 
