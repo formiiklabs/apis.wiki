@@ -9,7 +9,7 @@ Una vez iniciado el cliente, en la parte inferior se encuentra la opción de imp
 Seleccionamos la opción **Import Swagger 2.0**
 
 <img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/importarswagger.png" width="150">
-<img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/modalswagger.png" width="150">
+<img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/modalswagger.png" width="250">
 
 
 
