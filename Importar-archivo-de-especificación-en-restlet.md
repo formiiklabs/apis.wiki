@@ -24,7 +24,7 @@ Del lado derecho se despliegan los métodos disponibles
 <img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/metodos.png" width="270" align="center">
 
 
-Una vez seleccionado uno de los métodos disponibles, en el header **Ocp-Apim-Subscription-Key** ponemos la llave de acceso, posteriormente modificamos el *body* de la llamada con la información de nuestra llamada.
+Una vez seleccionado uno de los métodos disponibles, en el header **Ocp-Apim-Subscription-Key** ponemos la llave de acceso, posteriormente modificamos el *body* de la llamada con la información de nuestra prueba.
 
 
 
