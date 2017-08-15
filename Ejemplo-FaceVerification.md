@@ -2,7 +2,7 @@ Este servicio permite comparar 2 imagenes que contienen un rostro cada una, por 
 
 # Envío de imagenes
 
-Usamos el método **/face_verifier_downloadphoto** 
+Usamos el método **/face_verifier_downloadphoto** y enviamos 2 imagenes de personas similares fisicamente 
 
 ![Kevin James](http://media2.s-nbcnews.com/i/newscms/2015_16/495986/kevin-james-today-150416-tease_3e4dc98d7de5d43c5e98ddaa74246508.jpg)
 ![Pasaporte Duarte](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/pasaporte_duarte.jpg)
