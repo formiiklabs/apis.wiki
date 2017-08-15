@@ -11,5 +11,10 @@ Seleccionamos la opción **Import Swagger 2.0** y agregamos el archivo con la de
 <img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/importarswagger.png" width="150">
 <img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/modalswagger.png" width="270">
 
+Del lado derecho se despliegan los métodos disponibles
 
+<img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/metodos.png" width="270">
 
+Una vez seleccionado uno de los métodos disponibles, en el header **Ocp-Apim-Subscription-Key** ponemos la llave de acceso
+
+<img src="https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/ponerllave.png" width="270">
