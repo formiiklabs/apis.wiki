@@ -25,6 +25,7 @@ Usamos el metodo **/status_result_faceverifier** en el body indicamos el **uuid*
 y nos regresa la siguiente respuesta
 
 `{"status": "finished", "uuid": "b00131bf-b567-41db-b410-09b587d32683", "filename_selfie": "b00131bf-b567-41db-b410-09b587d32683__kevin-james-today-150416-tease_3e4dc98d7de5d43c5e98ddaa74246508.jpg", "filename_id": "b00131bf-b567-41db-b410-09b587d32683__pasaporte_duarte.jpg", "score": 0.7283424139022827, "verification": "not the same person"}`
+
 indicando que se trata de personas diferentes
 
 
