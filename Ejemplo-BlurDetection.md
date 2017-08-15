@@ -1,6 +1,6 @@
 Este método permite saber si la imagen de un documento es legible o no.
 
-# Envio de la imagen a verificar
+# Envío de la imagen a verificar
 
 Enviamos una imagen borrosa, usando el método **/blurdetection_downloadphoto**
 
