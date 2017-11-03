@@ -10,4 +10,6 @@ en el *body* especificamos lo siguiente:
 
 `{"id_url":"https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/dni_peru.jpg"}`
 
-y nos devuelve la siguiente respuesta
+y nos devuelve la siguiente respuesta indicando que se encolo para ser procesada
+
+`{"status": "queued", "filename_id": "febfc221-f24d-4836-a6b5-8d1230a2fd33__dni_peru.jpg", "uuid": "febfc221-f24d-4836-a6b5-8d1230a2fd33"}`
