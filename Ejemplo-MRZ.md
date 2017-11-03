@@ -29,3 +29,8 @@ y nos regresa la siguiente respuesta
 # Ejemplos
 ## INE (Documento de identidad - México)
 
+![](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/iferev1.jpg)
+
+`{"id_url":"https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/iferev1.jpg"}`
+
+`{"status": "completed", "filename_id": "ca6903e9-04ed-46aa-a5b4-9e60f3ce0c68__iferev1.jpg", "uuid": "ca6903e9-04ed-46aa-a5b4-9e60f3ce0c68", "mrz": {"surname": "RODRIGUEZ PEREZ", "valid_date_of_birth": true, "number": "155640286", "valid_number": true, "sex": "H", "names": "ESAU", "valid_expiration_date": true, "check_composite": "3", "type": "ID", "method": "direct", "mrz_type": "TD1", "optional1": "<<1894077294787", "check_expiration_date": "0", "optional2": "<O1<<DO472<", "valid_composite": false, "valid_score": 77, "nationality": "MEX", "check_number": "5", "country": "MEX", "check_date_of_birth": "9", "date_of_birth": "890312", "expiration_date": "271231"}}`
