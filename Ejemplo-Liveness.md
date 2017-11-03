@@ -1,0 +1,1 @@
+Esta función permite determinar si se trata de una persona viva o de una fotografía de un rostro.
