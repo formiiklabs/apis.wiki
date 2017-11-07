@@ -1,5 +1,8 @@
 Esta función permite obtener la información MRZ(de una imagen) de **pasaportes**,**visas**, **documentos de identidad** y otros documentos MRTD (Machine Readable Travel Document) que cumplan la normativa del ICAO.
 
+![](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/mrz.png)
+
+
 # Envío de imagen
 Usamos el método /mrzreader_downloadphoto y enviamos el url de la imagen que contiene la información MRZ. En este ejemplo utilizamos un DNI peruano.
 
