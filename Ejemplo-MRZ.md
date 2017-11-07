@@ -23,7 +23,7 @@ Usamos el método /status_result_mrzreader en el body enviamos el identificador 
 
 y nos regresa la siguiente respuesta
 
-```json
+```javascript
 {
     "status": "completed",
     "filename_id": "febfc221-f24d-4836-a6b5-8d1230a2fd33__dni_peru.jpg",
@@ -109,4 +109,31 @@ y nos regresa la siguiente respuesta
 
 ### Respuesta
 
-`{"status": "completed", "filename_id": "efc49992-cb9b-48b7-bb9e-9bdfab8b26b3__visa.jpg", "uuid": "efc49992-cb9b-48b7-bb9e-9bdfab8b26b3", "mrz": {"mrz_type": "MRVA", "surname": "PINYOL I DAVI", "optional1": "F1HDDOSG9X053392", "type": "VN", "country": "USA", "valid_date_of_birth": true, "check_date_of_birth": "1", "number": "BF241120<", "valid_number": true, "sex": "F", "valid_score": 100, "date_of_birth": "900321", "names": "MARTA", "check_expiration_date": "5", "expiration_date": "130511", "valid_expiration_date": true, "nationality": "ESP", "check_number": "0", "method": "black_tophat"}}`
+```javascript
+{
+    "status": "completed",
+    "filename_id": "efc49992-cb9b-48b7-bb9e-9bdfab8b26b3__visa.jpg",
+    "uuid": "efc49992-cb9b-48b7-bb9e-9bdfab8b26b3",
+    "mrz": {
+        "mrz_type": "MRVA",
+        "surname": "PINYOL I DAVI",
+        "optional1": "F1HDDOSG9X053392",
+        "type": "VN",
+        "country": "USA",
+        "valid_date_of_birth": true,
+        "check_date_of_birth": "1",
+        "number": "BF241120<",
+        "valid_number": true,
+        "sex": "F",
+        "valid_score": 100,
+        "date_of_birth": "900321",
+        "names": "MARTA",
+        "check_expiration_date": "5",
+        "expiration_date": "130511",
+        "valid_expiration_date": true,
+        "nationality": "ESP",
+        "check_number": "0",
+        "method": "black_tophat"
+    }
+}
+```
