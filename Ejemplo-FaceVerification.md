@@ -6,6 +6,8 @@ Usamos el método **/face_verifier_downloadphoto** y enviamos 2 imagenes de pers
 
 ![Kevin James](http://cinexagerar.com/wp-content/uploads/2016/11/kevin-james-today-150416-tease_3e4dc98d7de5d43c5e98ddaa74246508.jpg)
 
+![Pasaporte Duarte](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/pasaporte_duarte.jpg)
+
 
 en el *body* agregamos la url de cada imagen
 
