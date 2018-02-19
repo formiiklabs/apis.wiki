@@ -1,6 +1,6 @@
 Este método permite ampliar una imagen empleando un método llamado super resolución, el cual aumenta el tamaño de las imagenes sin perder detalles como los metodos tradicionales.
 
-# Envío de la imagen a verificar
+# Envío de la imagen a ampliar
 
 Enviamos una imagen, usando el método **/super_resolution**
 
