@@ -29,6 +29,6 @@ Nos devuelve una respuesta de la siguiente forma
 
 ![](https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/rostro.png)
 
-`{"filename_document": "e95e49a1-a1a9-43c7-98a6-af37a0e425f1__rostro_original.jpg", "status": "finished", "result": "https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/rostro.jpg"}`
+`{"filename_document": "e95e49a1-a1a9-43c7-98a6-af37a0e425f1__rostro_original.jpg", "status": "finished", "result": "https://formiiklabsapi1964.blob.core.windows.net/formiiklabssamples/e95e49a1-a1a9-43c7-98a6-af37a0e425f1_rostro.jpg"}`
 
 
