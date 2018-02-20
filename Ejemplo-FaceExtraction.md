@@ -17,7 +17,7 @@ Lo anterior nos devuelve la siguiente respuesta
 
 La cual indica que se acepto la petición y ya se encolo, proporcionandonos un identificador de la operacion.
 
-# Revisión de estatus y/o resultado de la imagen a verificar
+# Revisión de estatus y/o resultado de la imagen
 
 Enviamos el identificador de operación proporcionado en la acción anterior usando el método **/status_result_faceextraction**
 
